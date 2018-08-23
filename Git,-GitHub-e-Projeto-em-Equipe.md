@@ -1,4 +1,4 @@
-**[Em Elaboração. By Carlos Peçanha, 15/ago/2018]**
+**[Em Elaboração. By Carlos Peçanha, 22/ago/2018]**
 
 É interessante iniciarmos o projeto com a estruturação do ambiente de trabalho.
 Diante disto, hoje (08/ago/2018) iniciei os estudos em Git, GitHub e compartilhamento do Projeto em Equipe. 
@@ -13,10 +13,10 @@ Pode-se considerá-lo como uma "rede social de programação"!
 
 **No GitHub será possível:**
 
--Usar repositórios remotos;
--Acessar issue Traker (To Do list - lista de tarefas);
--Fazer Fork de um projeto (Fazer uma cópia ou bifurcar um projeto);
--Fazer Pull requests.
+* Usar repositórios remotos;
+* Acessar issue Traker (To Do list - lista de tarefas);
+* Fazer Fork de um projeto (Fazer uma cópia ou bifurcar um projeto);
+* Fazer Pull requests.
 
 Para usar o **Git na linha de comando**, você precisará baixar, instalar e configurar o Git no seu computador.
 Se você quer trabalhar com o Git localmente, mas não quer usar a linha de comando, você pode baixar e instalar o GitHub Desktop Client. 
@@ -25,18 +25,60 @@ Se você quer trabalhar com o Git localmente, mas não quer usar a linha de coma
 
 **COMO INSTALAR O GITHUB DESKTOP:**
 
--Baixar e instalar o GitHub Desktop;
--Informar seu usuário e senha do gitHub;
--Informar seu nome e email (Para identificar os commits que você fez. Qualquer pessoa poderá ver essas informações);
--Colaborar com GitHub? (Opcional);
--Pronto! GitHub Desktop instalado localmente.
+* Baixar e instalar o GitHub Desktop;
+* Informar seu usuário e senha do gitHub;
+* Informar seu nome e email (Para identificar os commits que você fez. Qualquer pessoa poderá ver essas informações);
+* Colaborar com GitHub? (Opcional);
+* Pronto! GitHub Desktop instalado localmente.
 
 **COMO CONFIGURAR O GITHUB DESKTOP:**
 
--Abra o GitHub Desktop;
--Selecione um dos seus repositórios listados;
--Indique o local onde deverá ser colocada uma cópia do repositório selecionado acima;
--Será criada uma cópia do "<>code" do referido repositório.
+* Abra o GitHub Desktop;
+* Selecione um dos seus repositórios listados;
+* Indique o local onde deverá ser colocada uma cópia do repositório selecionado acima;
+* Será criada uma cópia do "<>code" do referido repositório.
+
+(Achei o GitHub Desktop lento!)
+
+**COMO USAR O GIT VIA LINHA DE COMANDO :**
+
+1ª ETAPA: Criar uma conta GitHub
+* Passo 1: Acessar o site https://github.com/
+* Passo 2: Inscrever-se (Sign Up) no gitHub informando Username, email e password.
+* Passo 3: Após realizar a inscrição, acessar https://github.com/ e realizar login (Sign in)
+
+2ª ETAPA: Criar um repositório
+* Passo 1: Clicar em "New repository"
+* Passo 2: Informar o nome do repositório (Dica: Utilizar nomes curtos e fáceis de memorizar!)
+* Passo 3: Informar uma descrição (opcional)
+* Passo 4: Definir se o seu repositório será vísivel por qualquer pessoa porém somente pessoas autorizadas por você poderão fazer commits (Public) ou se só poderá ficar visível para pessoas autorizadas por você (Private)
+* Passo 5: Marcar a opção de incializar o repositório com um arquivo README (opcional) (para saber mais, acesse http://pichiliani.com.br/como-fazer-um-bom-readme-para-o-seu-github/)
+* Passo 6: Adicionar "gitignore" (para saber mais, acesse https://fjorgemota.com/gitignore-ou-como-ignorar-arquivos-no-git/)
+* Passo 7: Adicionar uma licença (para saber mais, clicar no ícone de informação)
+* Passo 8: Clicar em "Create repository"
+
+Em Repositories você poderá verificar que seu repositório foi criado!
+
+3ª ETAPA: Instalar o Git (Instalar a última versão)
+* Passo 1: Baixar e instalar o Git através de https://git-scm.com/downloads
+
+Ao clicar com o botão direito do mouse em uma pasta qualquer do seu computador, você poderá verificar a opção "Git Bash Here". Isto significa que o git foi instalado!
+
+4ª ETAPA: Fazer uma cópia do repositório criado no GitHub, para o seu computador
+* Passo 1: Criar uma pasta no seu computador onde quer colocar a cópia do repositório
+* Passo 2: No GitHub, navegar até o repositório criado (ex.: Clicar em "Repositories" e depois no seu repositório)
+* Passo 3: Clicar no botão verde "Clone or download"
+* Passo 4: Na seção "Clonar com HTTPs", clicar no botão que fica ao lado do endereço URL do repositório, para poder copiá-lo
+* Passo 5: Clicar com o botão direito do mouse na pasta criada no passo 1, e clicar em "Git Bash Here"
+* Passo 6: No Git Bash, digitar "git clone" e colar o URL que você copiou no passo 4. Ele ficará assim, com seu nome de usuário do GitHub em vez de YOUR-USERNAME: $ clone git https://github.com/ SEU-USERNAME / <o nome do seu Repositorio.git>
+* Passo 7: Pressionar Enter. Seu clone será criado!
+
+Basta acessar a pasta que você criou no seu computador, no passo 1, e verificar que a cópia do repositório foi realizada.
+
+**[EM ELABORAÇÃO]**
+
+
+
 
 **COMO FAZER UM FORK DE UM REPOSITÓRIO:**
 
@@ -69,6 +111,9 @@ Observei que precisaremos do seguinte: (Ainda estou confirmando os passos abaixo
 * HELP do www.github.com
 * https://www.youtube.com/watch?v=yOrkq7VZKT8
 * https://tableless.com.br/tudo-que-voce-queria-saber-sobre-git-e-github-mas-tinha-vergonha-de-perguntar/
+
+**[Alteração by Carlos Peçanha, 15/ago/2018]**
+**[Criação by Carlos Peçanha, 08/ago/2018]**
 
 **Obs: Em breve vamos deslocar todos os arquivos de regras e explicações da Aba "Code" para a Aba "Wiki".**
 **Pois tudo que for produzido nas respectivas máquinas pessoais e commitados para Projeto, cairá automaticamente na Aba "Code"**
